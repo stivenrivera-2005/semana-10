@@ -1,0 +1,8 @@
+Realizaria la segunda del backlog
+
+¿Qué significa para ti que una tarea esté “terminada”?
+Que he completado con extito todos los pasos requeridos cumpliendo con el objetivo.
+
+Funciona.
+Fue probada.
+Quedó registrada en Git
